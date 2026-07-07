@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+*_test_*.py
+*_fix_*.py
+*_write_*.py
+*_download_*.py
+*_check_*.py
+*_parse_*.py
+*_build_*.py
+*_refine_*.py
+*_integrate_*.py
+
+# Model weights (large, should be downloaded at runtime)
+*.pth
+
+# OS
+Thumbs.db
+.DS_Store

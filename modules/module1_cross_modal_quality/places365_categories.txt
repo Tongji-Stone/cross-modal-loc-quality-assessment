@@ -1,0 +1,365 @@
+0 airfield
+1 airplane cabin
+2 airport terminal
+3 alcove
+4 alley
+5 amphitheater
+6 amusement arcade
+7 amusement park
+8 outdoor
+9 aquarium
+10 aqueduct
+11 arcade
+12 arch
+13 archaelogical excavation
+14 archive
+15 hockey
+16 performance
+17 rodeo
+18 army base
+19 art gallery
+20 art school
+21 art studio
+22 artists loft
+23 assembly line
+24 outdoor
+25 public
+26 attic
+27 auditorium
+28 auto factory
+29 auto showroom
+30 badlands
+31 shop
+32 exterior
+33 interior
+34 ball pit
+35 ballroom
+36 bamboo forest
+37 bank vault
+38 banquet hall
+39 bar
+40 barn
+41 barndoor
+42 baseball field
+43 basement
+44 indoor
+45 bathroom
+46 indoor
+47 outdoor
+48 beach
+49 beach house
+50 beauty salon
+51 bedchamber
+52 bedroom
+53 beer garden
+54 beer hall
+55 berth
+56 biology laboratory
+57 boardwalk
+58 boat deck
+59 boathouse
+60 bookstore
+61 indoor
+62 botanical garden
+63 indoor
+64 bowling alley
+65 boxing ring
+66 bridge
+67 building facade
+68 bullring
+69 burial chamber
+70 bus interior
+71 indoor
+72 butchers shop
+73 butte
+74 outdoor
+75 cafeteria
+76 campsite
+77 campus
+78 natural
+79 urban
+80 candy store
+81 canyon
+82 car interior
+83 carrousel
+84 castle
+85 catacomb
+86 cemetery
+87 chalet
+88 chemistry lab
+89 childs room
+90 indoor
+91 outdoor
+92 classroom
+93 clean room
+94 cliff
+95 closet
+96 clothing store
+97 coast
+98 cockpit
+99 coffee shop
+100 computer room
+101 conference center
+102 conference room
+103 construction site
+104 corn field
+105 corral
+106 corridor
+107 cottage
+108 courthouse
+109 courtyard
+110 creek
+111 crevasse
+112 crosswalk
+113 dam
+114 delicatessen
+115 department store
+116 sand
+117 vegetation
+118 desert road
+119 outdoor
+120 dining hall
+121 dining room
+122 discotheque
+123 outdoor
+124 dorm room
+125 downtown
+126 dressing room
+127 driveway
+128 drugstore
+129 door
+130 elevator lobby
+131 elevator shaft
+132 embassy
+133 engine room
+134 entrance hall
+135 indoor
+136 excavation
+137 fabric store
+138 farm
+139 fastfood restaurant
+140 cultivated
+141 wild
+142 field road
+143 fire escape
+144 fire station
+145 fishpond
+146 indoor
+147 indoor
+148 food court
+149 football field
+150 broadleaf
+151 forest path
+152 forest road
+153 formal garden
+154 fountain
+155 galley
+156 indoor
+157 outdoor
+158 gas station
+159 exterior
+160 indoor
+161 outdoor
+162 gift shop
+163 glacier
+164 golf course
+165 indoor
+166 outdoor
+167 grotto
+168 indoor
+169 indoor
+170 outdoor
+171 harbor
+172 hardware store
+173 hayfield
+174 heliport
+175 highway
+176 home office
+177 home theater
+178 hospital
+179 hospital room
+180 hot spring
+181 outdoor
+182 hotel room
+183 house
+184 outdoor
+185 ice cream parlor
+186 ice floe
+187 ice shelf
+188 indoor
+189 outdoor
+190 iceberg
+191 igloo
+192 industrial area
+193 outdoor
+194 islet
+195 indoor
+196 jail cell
+197 japanese garden
+198 jewelry shop
+199 junkyard
+200 kasbah
+201 outdoor
+202 kindergarden classroom
+203 kitchen
+204 lagoon
+205 natural
+206 landfill
+207 landing deck
+208 laundromat
+209 lawn
+210 lecture room
+211 legislative chamber
+212 indoor
+213 outdoor
+214 lighthouse
+215 living room
+216 loading dock
+217 lobby
+218 lock chamber
+219 locker room
+220 mansion
+221 manufactured home
+222 indoor
+223 outdoor
+224 marsh
+225 martial arts gym
+226 mausoleum
+227 medina
+228 mezzanine
+229 water
+230 outdoor
+231 motel
+232 mountain
+233 mountain path
+234 mountain snowy
+235 indoor
+236 indoor
+237 outdoor
+238 music studio
+239 natural history museum
+240 nursery
+241 nursing home
+242 oast house
+243 ocean
+244 office
+245 office building
+246 office cubicles
+247 oilrig
+248 operating room
+249 orchard
+250 orchestra pit
+251 pagoda
+252 palace
+253 pantry
+254 park
+255 indoor
+256 outdoor
+257 parking lot
+258 pasture
+259 patio
+260 pavilion
+261 pet shop
+262 pharmacy
+263 phone booth
+264 physics laboratory
+265 picnic area
+266 pier
+267 pizzeria
+268 playground
+269 playroom
+270 plaza
+271 pond
+272 porch
+273 promenade
+274 indoor
+275 racecourse
+276 raceway
+277 raft
+278 railroad track
+279 rainforest
+280 reception
+281 recreation room
+282 repair shop
+283 residential neighborhood
+284 restaurant
+285 restaurant kitchen
+286 restaurant patio
+287 rice paddy
+288 river
+289 rock arch
+290 roof garden
+291 rope bridge
+292 ruin
+293 runway
+294 sandbox
+295 sauna
+296 schoolhouse
+297 science museum
+298 server room
+299 shed
+300 shoe shop
+301 shopfront
+302 indoor
+303 shower
+304 ski resort
+305 ski slope
+306 sky
+307 skyscraper
+308 slum
+309 snowfield
+310 soccer field
+311 stable
+312 baseball
+313 football
+314 soccer
+315 indoor
+316 outdoor
+317 staircase
+318 storage room
+319 street
+320 platform
+321 supermarket
+322 sushi bar
+323 swamp
+324 swimming hole
+325 indoor
+326 outdoor
+327 outdoor
+328 television room
+329 television studio
+330 asia
+331 throne room
+332 ticket booth
+333 topiary garden
+334 tower
+335 toyshop
+336 train interior
+337 platform
+338 tree farm
+339 tree house
+340 trench
+341 tundra
+342 ocean deep
+343 utility room
+344 valley
+345 vegetable garden
+346 veterinarians office
+347 viaduct
+348 village
+349 vineyard
+350 volcano
+351 outdoor
+352 waiting room
+353 water park
+354 water tower
+355 waterfall
+356 watering hole
+357 wave
+358 wet bar
+359 wheat field
+360 wind farm
+361 windmill
+362 yard
+363 youth hostel
+364 zen garden
