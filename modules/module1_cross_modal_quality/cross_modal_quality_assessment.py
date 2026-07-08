@@ -298,7 +298,7 @@ class AdaptiveWeightNetwork:
         self.logger = logging.getLogger('WeightNetwork')
         self.params = self._heuristic_weights()
         if pretrained:
-            self.params["b3"] = np.array([0.2, -0.2], dtype=np.float32)
+            self.load_trained_weights()
 
     def _heuristic_weights(self):
         # Knowledge-injected weights: corridor->vision, outdoor->LiDAR, hall->balanced
@@ -317,6 +317,19 @@ class AdaptiveWeightNetwork:
 
     def clear_manual_weights(self):
         self._use_manual = False
+
+    def load_trained_weights(self, path=None):
+        import os
+        if path is None:
+            path = os.path.join(os.path.dirname(__file__), "trained_weights.npz")
+        try:
+            data = np.load(path)
+            self.params = {k: data[k] for k in ["W1","b1","W2","b2","W3","b3"]}
+            self.logger.info("Loaded trained weights from " + path)
+            return True
+        except Exception as e:
+            self.logger.warning("Failed to load trained weights: " + str(e))
+            return False
 
     def predict(self, context_vector: np.ndarray) -> Tuple[float, float]:
         if hasattr(self, "_use_manual") and self._use_manual:
